@@ -1,6 +1,7 @@
 ## SWOT
 Inference of cell-type composition and single-cell spatial maps from spatial transcriptomics data with SWOT
 
+This work has been published on Communications Biology, 2025. The whole paper is available at https://doi.org/10.1038/s42003-025-09001-y.
 
 ## Contents
 
@@ -15,7 +16,11 @@ This project is a python implementation of SWOT, which is introduced in the pape
 
 SWOT is a spatially weighted optimal transport method that integrates single-cell RNA sequencing data with spatial transcriptomics data for the inference of cell-type composition and single-cell spatial maps. It contains two principal components: an optimal transport module for learning a cell-to-spot mapping and a cell mapping module for estimating cell-type proportions, cell numbers, and cell coordinates per spot.
 
-All the analysis code and processed data required to produce main figures presented in the manuscript can be found at Figshare: https://doi.org/10.6084/m9.figshare.29827427.
+[Figure 1.tif](https://github.com/user-attachments/files/36525801/Figure.1.tif)
+
+
+
+All the analysis code and processed data required to produce main figures presented in the manuscript can be found at Figshare: https://doi.org/10.6084/m9.figshare.29827427.v1.
 
 ## Installation
 We suggest using a separate conda environment for installing SWOT. SWOT can be run in Windows Powershell or Linux Bash shell.
